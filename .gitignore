@@ -1,0 +1,37 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local environments and secrets
+.venv/
+venv/
+.env
+.env.*
+config.yaml
+config.local.yaml
+
+# Local proprietary strategies (never publish to GitHub)
+/private_strategies/
+
+# Generated market data and logs
+/data/
+/backtests/
+*.log
+logs/
+
+# Codex scratch/output directories
+work/
+outputs/
+
+# Editors and operating systems
+.DS_Store
+.idea/
+.vscode/
